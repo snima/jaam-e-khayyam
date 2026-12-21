@@ -1,0 +1,2144 @@
+{
+  "collection": "رباعیات خیام مطابق انتخاب و تصحیح محمدعلی فروغی و دکتر قاسم غنی، به روایت گنجور",
+  "sourceIndex": "https://ganjoor.net/khayyam/robaee/",
+  "retrieved": "2026-12-21",
+  "attributionNote": "حضور در این مجموعه، به معنای اثبات انتساب قطعی به خیام نیست. اختلاف نسخه‌ها و انتساب در رباعیات وجود دارد.",
+  "poems": [
+    {
+      "id": 1,
+      "lines": [
+        "برخیز بُتا، بیا ز بهر دل ما",
+        "حل کن به جمال خویشتن مشکل ما",
+        "یک کوزه شراب تا به هم نوش کنیم",
+        "زآن پیش که کوزه‌ها کنند از گِل ما"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh1",
+      "multipleAttribution": false,
+      "textSha256": "456cf58d0a71c7f65f64549fec0423f443feb9b0c5a51958d485022886c0bc6d"
+    },
+    {
+      "id": 2,
+      "lines": [
+        "چون عهده نمی‌شود کسی فردا را",
+        "حالی خوش دار این دلِ پر سودا را",
+        "مِی نوش به ماهتاب ای ماه که ماه",
+        "بسیار بتابد و نیابد ما را"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh2",
+      "multipleAttribution": true,
+      "textSha256": "9a987ce21eb4bea43a8b7f334fdf3a743bfc3a771fd81d26c3d54ea89c70ac4f"
+    },
+    {
+      "id": 3,
+      "lines": [
+        "قرآن که مهین کلام خوانند آن را",
+        "گه‌گاه نه بر دوام خوانند آن را",
+        "بر گِردِ پیاله، آیتی هست مقیم",
+        "کاندر همه جا مدام خوانند آن را"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh3",
+      "multipleAttribution": true,
+      "textSha256": "93c410118708fc2475ae8b56321eb1ee64ca49bcebdd5f72e24d65573edaaa11"
+    },
+    {
+      "id": 4,
+      "lines": [
+        "گر مِی نخوری طعنه مزن مستان را",
+        "بنیاد مکَن تو حیله و دستان را",
+        "تو غره بدان مشو که مِی می‌نخوری",
+        "صد لقمه خوری که مِی غلام است آن را"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh4",
+      "multipleAttribution": false,
+      "textSha256": "16388066903a2e826db498ce0aadbaca70ab26de7e1f8e1e3fc4a29d3cef75b6"
+    },
+    {
+      "id": 5,
+      "lines": [
+        "هر چند که رنگ و بوی زیباست مرا",
+        "چون لاله رخ و چو سرو بالاست مرا",
+        "معلوم نشد که در طرب‌خانهٔ خاک",
+        "نقاش ازل بهر چه آراست مرا"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh5",
+      "multipleAttribution": false,
+      "textSha256": "ae4aabac998a8d8980f3925cac287d701ed1472192660e883ff69377c4776db9"
+    },
+    {
+      "id": 6,
+      "lines": [
+        "ماییم و می و مُطرب و این کنجِ خراب",
+        "جان و دل و جام و جامه پُر دُردِ شراب",
+        "فارغ ز امیدِ رحمت و بیمِ عذاب",
+        "آزاد ز خاک و باد و از آتش و آب"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh6",
+      "multipleAttribution": false,
+      "textSha256": "78bb25f85e2ff030f6c27ce44467df28344c20c8e47a52d1c0c2a365fb2acb9f"
+    },
+    {
+      "id": 7,
+      "lines": [
+        "آن قصر که جمشید در او جام گرفت",
+        "آهو بچه کرد و روبَه آرام گرفت",
+        "بهرام که گور می‌گرفتی همه عمر",
+        "دیدی که چگونه گور بهرام گرفت؟"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh7",
+      "multipleAttribution": true,
+      "textSha256": "1a876bc756077d037e84b2e466672fa128bc55d82478b72e2748288d194de411"
+    },
+    {
+      "id": 8,
+      "lines": [
+        "ابر آمد و باز بر سرِ سبزه گریست",
+        "بی بادهٔ گلرنگ نمی‌باید زیست",
+        "این سبزه که امروز تماشاگه ماست",
+        "تا سبزهٔ خاک ما تماشاگه کیست!"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh8",
+      "multipleAttribution": false,
+      "textSha256": "0114557507fe7c1cf81a3d999cc0059113daa04e5830ea765c0f9b57e5893a49"
+    },
+    {
+      "id": 9,
+      "lines": [
+        "اکنون که گل سعادتت پربار است",
+        "دست تو ز جام مِی چرا بیکار است؟",
+        "مِی خور که زمانه دشمنی غدار است",
+        "دریافتن روز چنین دشوار است"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh9",
+      "multipleAttribution": false,
+      "textSha256": "a47d16636bbaf100a7378d2447407800d3c4254a2b3649cb37e3f7741ae4265f"
+    },
+    {
+      "id": 10,
+      "lines": [
+        "امروز تو را دسترس فردا نیست",
+        "واندیشهٔ فردات به جز سودا نیست",
+        "ضایع مکن این دم ار دلت شیدا نیست",
+        "کاین باقی عمر را بها پیدا نیست"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh10",
+      "multipleAttribution": false,
+      "textSha256": "027aad63c5238f025d4a7705d2dba70d33113c2ba0139c6ba0902c601c9e5928"
+    },
+    {
+      "id": 11,
+      "lines": [
+        "ای آمده از عالم روحانی تفت",
+        "حیران شده در پنج و چهار و شش و هفت",
+        "مِی نوش، ندانی ز کجا آمده‌ای",
+        "خوش باش، ندانی به کجا خواهی رفت"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh11",
+      "multipleAttribution": false,
+      "textSha256": "5e566f8288a68ad57644f5bed665e31ad173dd155c2dc88190069a84642e1454"
+    },
+    {
+      "id": 12,
+      "lines": [
+        "ای چرخ فلک! خرابی از کینهٔ توست",
+        "بی‌دادگری شیوهٔ دیرینهٔ توست",
+        "ای خاک! اگر سینهٔ تو بشکافند",
+        "بس گوهر قیمتی که در سینهٔ توست"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh12",
+      "multipleAttribution": false,
+      "textSha256": "0e6f950dd79d2fd8f955524788d240aa5fabbc28a2b408d48b0e6cf12116f5ea"
+    },
+    {
+      "id": 13,
+      "lines": [
+        "ای دل! چو زمانه می‌کند غمناکت",
+        "ناگه برود ز تن روانِ پاکت",
+        "بر سبزه نشین و خوش بِزی روزی چند",
+        "زآن پیش که سبزه بَردَمد از خاکت"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh13",
+      "multipleAttribution": false,
+      "textSha256": "46ab1fb38b94d17915d35b1118442e502332e07f2ae14389580b5dbf42b0060c"
+    },
+    {
+      "id": 14,
+      "lines": [
+        "این بحرِ وجود آمده بیرون ز نَهُفْت",
+        "کس نیست که این گوهرِ تحقیق بِسُفْت",
+        "هر کس سخنی از سرِ سودا گفتند",
+        "ز‌آن روی که هست‌، کس نمی‌داند گفت"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh14",
+      "multipleAttribution": false,
+      "textSha256": "5abbfcc73a0572c2efdf9ca4dfc7bc3a7ec330c61726f7eaf012d91074580f6a"
+    },
+    {
+      "id": 15,
+      "lines": [
+        "این کوزه چو من عاشقِ زاری بوده‌ست",
+        "در بندِ سرِ زلفِ نگاری بوده‌ست",
+        "این دسته که بر گردنِ او می‌بینی",
+        "دستی‌ست که بر گردنِ یاری بوده‌ست"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh15",
+      "multipleAttribution": false,
+      "textSha256": "6088253a363c0979ffee1a3a6efa455176a520f3d488082e0ecb725f2ef2dce4"
+    },
+    {
+      "id": 16,
+      "lines": [
+        "این کوزه که آبخوارهٔ مزدوری‌ست",
+        "از دیدهٔ شاهی و دل دستوری‌ست",
+        "هر کاسهٔ می که بر کف مخموری‌ست",
+        "از عارض مستی و لب مستوری‌ست"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh16",
+      "multipleAttribution": false,
+      "textSha256": "10ac20878aaf9206703319f1f4ad9bed836ade4b6a151e822344736576d6791d"
+    },
+    {
+      "id": 17,
+      "lines": [
+        "این کهنه‌رباط را که عالم نام است",
+        "و‌آرامگه ابلقِ صبح و شام است",
+        "بزمی‌ست که واماندۀ صد جمشید است",
+        "قصری‌ست که تکیه‌گاه صد بهرام است"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh17",
+      "multipleAttribution": false,
+      "textSha256": "6d2d15abfa044703af9913830597accdb971951da0504d452171a4a330909375"
+    },
+    {
+      "id": 18,
+      "lines": [
+        "این یک دو سه روز نوبت عمر گذشت",
+        "چون آب به جویبار و چون باد به دشت",
+        "هرگز غم دو روز مرا یاد نگشت",
+        "روزی که نیامده‌ست و روزی که گذشت"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh18",
+      "multipleAttribution": false,
+      "textSha256": "3ea13fa92c8ebecd21546be7a055954a4664d583cd3d55251e91b44fef65d10c"
+    },
+    {
+      "id": 19,
+      "lines": [
+        "بر چهرۀ گل نسیم نوروز خوش است",
+        "در صحن چمن روی دل‌افروز خوش است",
+        "از دی که گذشت هر چه گویی خوش نیست",
+        "خوش باش و ز دی مگو که امروز خوش است"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh19",
+      "multipleAttribution": true,
+      "textSha256": "3ded8e30434741654b2352ab162ce8021e207ef151bdd669825f75d099aabab8"
+    },
+    {
+      "id": 20,
+      "lines": [
+        "پیش از من و تو لیل و نهاری بوده‌ست",
+        "گردنده فلک نیز به کاری بوده است",
+        "هر جا که قدم نهی تو بر روی زمین",
+        "آن مردمک چشم نگاری بوده‌ست"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh20",
+      "multipleAttribution": false,
+      "textSha256": "3b50f8fc4f758e4bf5dc37dc90ccc16a0e4ec8e5d6b878eeee9510ed979e6e84"
+    },
+    {
+      "id": 21,
+      "lines": [
+        "تا چند زنم به روی دریاها خشت",
+        "بیزار شدم ز بت‌پرستان کنشت",
+        "خیام که گفت دوزخی خواهد بود؟",
+        "که رفت به دوزخ و که آمد ز بهشت؟"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh21",
+      "multipleAttribution": false,
+      "textSha256": "bf0c49eb627e7fa15c63986721fe2211894d1bbed4c61478e228627d77cac443"
+    },
+    {
+      "id": 22,
+      "lines": [
+        "ترکیبِ پیاله‌ای که در هم پیوست",
+        "بشکستنِ آن روا نمی‌دارد مست",
+        "چندین سر و پایِ نازنین از سرِ دست",
+        "از مِهر که پیوست‌ و به کین که شکست؟"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh22",
+      "multipleAttribution": false,
+      "textSha256": "ef64ae329c41fbf27c04f9ac531c3f43cb2d20b0d93be6a52e8a1508e2cd1123"
+    },
+    {
+      "id": 23,
+      "lines": [
+        "ترکیب طبایع چو به کام تو دمی‌ست",
+        "رو شاد بِزی اگر چه بر تو ستمی‌ست",
+        "با اهل خرد باش که اصل تن تو",
+        "گَردی و نسیمی و غباری و دمی‌ست"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh23",
+      "multipleAttribution": true,
+      "textSha256": "b280ea6baa676550be6058eebe307a924428de9fb399ef832cb4770504192dfe"
+    },
+    {
+      "id": 24,
+      "lines": [
+        "چون ابر به نوروز رخِ لاله بِشُسْت",
+        "برخیز و به جامِ باده کن عزمِ دُرُسْت",
+        "کاین سبزه که امروز تماشاگهِ توست",
+        "فردا همه از خاک تو برخواهد رُسْت"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh24",
+      "multipleAttribution": false,
+      "textSha256": "0cf748a423798b800d1504a613aabe4f395fe6ee02f0d827777c8f406b6da03c"
+    },
+    {
+      "id": 25,
+      "lines": [
+        "چون بلبل مست راه در بستان یافت",
+        "روی گل و جام باده را خندان یافت",
+        "آمد به زبان حال در گوشم گفت",
+        "«دریاب که عمر رفته را نتوان یافت»"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh25",
+      "multipleAttribution": true,
+      "textSha256": "59652d524e8676d7e4c6a9be765e486db1efae39506cb8bb6a81c8ca5007444c"
+    },
+    {
+      "id": 26,
+      "lines": [
+        "چون چرخ به کامِ یک خردمند نگشت",
+        "خواهی تو فلک هَفت شُمُر‌، خواهی هَشت",
+        "چون باید مُرد و آرزوها همه هِشت",
+        "چه مور خورَد به گور و چه گرگ به دشت‌!"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh26",
+      "multipleAttribution": false,
+      "textSha256": "6a206c75db13fa1dc4077e0751b5583412050a5497e1a3cc191800a1239759f0"
+    },
+    {
+      "id": 27,
+      "lines": [
+        "چون لاله به نوروز قدح گیر به دست",
+        "با لاله‌رخی اگر تو را فرصت هست",
+        "مِی نوش به خرمی که این چرخ کهن",
+        "ناگاه تو را چو خاک گرداند پست"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh27",
+      "multipleAttribution": false,
+      "textSha256": "41672c08cd069ac3769a20cb398f54bc9d41615a35d31ad754fe7cc0919ad995"
+    },
+    {
+      "id": 28,
+      "lines": [
+        "چون نیست حقیقت و یقین اندر دست",
+        "نتوان به امید شَک همه عمر نشست",
+        "هان تا ننهیم جامِ مِی از کف دست",
+        "در بی‌خبری، مَرد، چه هشیار و چه مست"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh28",
+      "multipleAttribution": false,
+      "textSha256": "caa1eed72f4035e1f7afe27af62ee253dd6c3456e48e3096effab1ef385daca1"
+    },
+    {
+      "id": 29,
+      "lines": [
+        "چون نیست ز هر چه هست جز باد به دست",
+        "چون هست به هر چه هست نقصان و شکست",
+        "انگار که هر چه هست در عالم نیست",
+        "پندار که هر چه نیست در عالم هست"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh29",
+      "multipleAttribution": true,
+      "textSha256": "b5c29278835f52e93ab31993a365c4d6275c8a3e8aa0a4437dca98967f381df4"
+    },
+    {
+      "id": 30,
+      "lines": [
+        "خاکی که به زیر پای هر نادانی‌ست",
+        "کفّ صنمیّ و چهرهٔ جانانی‌ست",
+        "هر خشت که بر کنگرهٔ ایوانی‌ست",
+        "انگشت وزیر یا سر سلطانی‌ست"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh30",
+      "multipleAttribution": false,
+      "textSha256": "7e2f3f27c818f637e2b2e482ea77a370686c1d9667a3b3ab3ed62d1cf1efe0e9"
+    },
+    {
+      "id": 31,
+      "lines": [
+        "دارنده چو ترکیب طبایع آراست",
+        "از بهر چه افکندش اندر کم و کاست؟",
+        "گر نیک آمد‌، شکستن از بهر چه بود‌؟",
+        "ور نیک نیامد‌ این صُوَر، عیب که راست‌؟"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh31",
+      "multipleAttribution": false,
+      "textSha256": "f3c8baf463222e4e6cdf87a9836ee49bae8648b380e3fcfc9dce8c88c1d9c88e"
+    },
+    {
+      "id": 32,
+      "lines": [
+        "در پردۀ اسرار کسی را ره نیست",
+        "زین تعبیه، جانِ هیچ کس آگه نیست",
+        "جز در دلِ خاک هیچ منزلگه نیست",
+        "مِی خور که چنین فسانه‌ها کوته نیست"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh32",
+      "multipleAttribution": false,
+      "textSha256": "0aaec0e142e8a4dab8f8eeaefc00b0ceaae82b2c2040ada7c8873ec1f7953a34"
+    },
+    {
+      "id": 33,
+      "lines": [
+        "در خواب بُدَم، مرا خردمندی گفت",
+        "کز خواب کسی را گُلِ شادی نشکفت",
+        "کاری چه کنی که با اَجَل باشد جفت‌؟",
+        "مِی خور که به زیر خاک می‌باید خُفْت"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh33",
+      "multipleAttribution": false,
+      "textSha256": "998c47c34ec375b3c61ab2d47266565a9bc9f7e245bf9cc78108b197234baff1"
+    },
+    {
+      "id": 34,
+      "lines": [
+        "در دایره‌ای که آمد و رفتن ماست",
+        "او را نه بدایت، نه نهایت پیدا‌ست",
+        "کس می‌نزند دمی در این معنی راست",
+        "کاین آمدن از کجا و رفتن به کجاست!"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh34",
+      "multipleAttribution": false,
+      "textSha256": "97b6f1f09ec1d789ab33ed3efc517dbf67a40f1c51bf221e1ac993e6bef81c5a"
+    },
+    {
+      "id": 35,
+      "lines": [
+        "در فصل بهار اگر بتی حورسرشت",
+        "یک ساغر مِی دهد مرا بر لب کِشت",
+        "هرچند به نزد عامه این باشد زشت",
+        "سگ به ز من است اگر برم نامِ بهشت"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh35",
+      "multipleAttribution": false,
+      "textSha256": "20d73ade9c41e608882522e9c4b6d26c134b2020c3bfb81e4c7b4164a746935e"
+    },
+    {
+      "id": 36,
+      "lines": [
+        "دریاب که از روح جدا خواهی رفت",
+        "در پردهٔ اسرار، فنا خواهی رفت",
+        "مِی نوش، ندانی از کجا آمده‌ای",
+        "خوش باش، ندانی به کجا خواهی رفت"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh36",
+      "multipleAttribution": false,
+      "textSha256": "67ea156dd85d58082615531b7084e7013823cb1bb21940274376f1c38900d475"
+    },
+    {
+      "id": 37,
+      "lines": [
+        "ساقی گل و سبزه بس طربناک شده‌ست",
+        "دریاب که هفتهٔ دگر خاک شده‌ست",
+        "می نوش و گلی بچین که تا درنگری",
+        "گل خاک شده‌ست و سبزه خاشاک شده‌ست"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh37",
+      "multipleAttribution": false,
+      "textSha256": "2e731569e5f0f37fe597d5f3f49736523d7177cada09236a56c7b296982ca90c"
+    },
+    {
+      "id": 38,
+      "lines": [
+        "عمری‌ست مرا تیره و کاری‌ست نه راست",
+        "محنت همه افزوده و راحت کم و کاست",
+        "شکر ایزد را که آنچه اسباب بلا‌ست",
+        "ما را ز کس دگر نمی‌باید خواست"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh38",
+      "multipleAttribution": true,
+      "textSha256": "fe9b8a89fdc1a813e34c84671a0d7bf60af9cf468b630239ca3c07e40668af00"
+    },
+    {
+      "id": 39,
+      "lines": [
+        "فصل گل و طرف جویبار و لب کشت",
+        "با یک دو سه اهل و لعبتی حور‌سرشت",
+        "پیش آر قدح که باده‌نوشان صبوح",
+        "آسوده ز مسجد‌ند و فارغ ز کنشت"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh39",
+      "multipleAttribution": false,
+      "textSha256": "aca3e01f9e11b8ae270f9d4456eac4debb2e599d4e616824d2dc4bc7d30ac5ac"
+    },
+    {
+      "id": 40,
+      "lines": [
+        "گر شاخِ بقا ز بیخِ بختت رُسْته‌ست",
+        "ور بر تنِ تو، عُمْر، لباسی چُسْت است",
+        "در خیمهٔ تن که سایبانی‌ست تو را",
+        "هان تکیه مکن که چارمیخش سُسْت است"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh40",
+      "multipleAttribution": false,
+      "textSha256": "eebff5922ed8063acd01bb915ca5666edb11a60cb7b15d33125f43c998da360c"
+    },
+    {
+      "id": 41,
+      "lines": [
+        "گویند کسان بهشت با حور خوش است",
+        "من می‌گویم که آب انگور خوش است",
+        "این نقد بگیر و دست از آن نسیه بدار",
+        "که‌آواز دهل شنیدن از دور خوش است"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh41",
+      "multipleAttribution": false,
+      "textSha256": "74c8fe1a05077c04ceef0744ae48575f7971d58a9d2ba12e58b3f4ab0ce182e2"
+    },
+    {
+      "id": 42,
+      "lines": [
+        "گویند مرا که‌ دوزخی باشد مست‌",
+        "قولی‌ست خلاف‌، دل در آن نتوان بست",
+        "گر عاشق و می‌خواره به دوزخ باشند",
+        "فردا بینی بهشت همچون کف دست"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh42",
+      "multipleAttribution": true,
+      "textSha256": "278959218bda2dbf5b7e1d1d4e512a946c5a4367b3c33d81301d3ee227bae786"
+    },
+    {
+      "id": 43,
+      "lines": [
+        "من هیچ ندانم که مرا آن‌که سرشت",
+        "از اهل بهشت کرد یا دوزخ زشت",
+        "جامی و بتی و بربطی بر لب کشت",
+        "این هرسه مرا نقد و تو را نسیه بهشت"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh43",
+      "multipleAttribution": false,
+      "textSha256": "e70aa9e201e236f34828881f7616bb31a990205d446b795e0069808d1200e0ae"
+    },
+    {
+      "id": 44,
+      "lines": [
+        "مهتاب به نور دامن شب بشکافت",
+        "می نوش دمی بهتر از این نتوان یافت",
+        "خوش باش و میندیش که مهتاب بسی",
+        "اندر سر خاک یک به یک خواهد تافت"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh44",
+      "multipleAttribution": true,
+      "textSha256": "b91f83c45a10f847de0ad410fefbbaf68dbff97e49ea11be354ea419ffecee33"
+    },
+    {
+      "id": 45,
+      "lines": [
+        "می‌خوردن و شادبودن، آیینِ من است",
+        "فارغ‌بودن ز کفر و دین، دینِ من است",
+        "گفتم به عروسِ دهر: «کابینِ تو چیست؟»",
+        "گفتا: «دلِ خُرَّمِ تو، کابینِ من است»"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh45",
+      "multipleAttribution": false,
+      "textSha256": "f23626015303b3945885a9362e2e4b0a4a8d0b7dda20675ecb165dbef19409d2"
+    },
+    {
+      "id": 46,
+      "lines": [
+        "می لعل مذاب است و صراحی کان است",
+        "جسم است پیاله و شرابش جان است",
+        "آن جام بلورین که ز می خندان است",
+        "اشکی است که خون دل در او پنهان است"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh46",
+      "multipleAttribution": false,
+      "textSha256": "40167cab74a0abdd6b6c8d8097c0d5c65a87408d1eac994b0c01157b6c38c5f6"
+    },
+    {
+      "id": 47,
+      "lines": [
+        "می نوش که عمر جاودانی این است",
+        "خود حاصلت از دور جوانی این است",
+        "هنگام گل و باده و یاران سرمست",
+        "خوش باش دمی که زندگانی این است"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh47",
+      "multipleAttribution": false,
+      "textSha256": "9aedf7e13446a5884d3c4114f60427352d1419209389a9d7693eeaccfcdc0b63"
+    },
+    {
+      "id": 48,
+      "lines": [
+        "نیکی و بدی که در نهاد بشر است",
+        "شادی و غمی که در قضا و قدر است",
+        "با چرخ مکن حواله کاندر ره عقل",
+        "چرخ از تو هزار بار بیچاره‌تر است"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh48",
+      "multipleAttribution": false,
+      "textSha256": "ac9561ca97a185f30474293385e03f8677545d236e749089e79e910be4f884d9"
+    },
+    {
+      "id": 49,
+      "lines": [
+        "در هر دشتی که لاله‌زاری بوده‌ست",
+        "از سرخی خون شهریاری بوده‌ست",
+        "هر شاخ بنفشه کز زمین می‌روید",
+        "خالی‌ست که بر رخ نگاری بوده‌ست"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh49",
+      "multipleAttribution": false,
+      "textSha256": "2043aa2766338f6d63bf6e4a5e7d845ad545cd66d0f9e277c0062b74922a244b"
+    },
+    {
+      "id": 50,
+      "lines": [
+        "هر ذره که در خاک زمینی بوده‌ست",
+        "پیش از من و تو تاج و نگینی بوده‌ست",
+        "گرد از رخ نازنین به آزرم فشان",
+        "کآن هم رخ خوب نازنینی بوده‌ست"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh50",
+      "multipleAttribution": false,
+      "textSha256": "2baba623cd09a50549f1c09e86c55e560e8d21c14cc5f2955592660211ea87fe"
+    },
+    {
+      "id": 51,
+      "lines": [
+        "هر سبزه که بر کنار جویی رسته‌ست",
+        "گویی ز لب فرشته‌خویی رسته‌ست",
+        "پا بر سر سبزه تا به خواری ننهی",
+        "کآن سبزه ز خاک لاله‌رویی رسته‌ست"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh51",
+      "multipleAttribution": false,
+      "textSha256": "b1f3193d97e8168d61731960a107f3295bf544a6df4381b79b40862d8c4c03ca"
+    },
+    {
+      "id": 52,
+      "lines": [
+        "یک جرعهٔ می ز ملک کاووس به است",
+        "از تخت قباد و ملکت طوس به است",
+        "هر ناله که رندی به سحرگاه زند",
+        "از طاعت زاهدان سالوس به است"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh52",
+      "multipleAttribution": false,
+      "textSha256": "af1059eb2e01f1cf89dba948a7b29f2163a68e1cc4cf4efcaba29616287076ef"
+    },
+    {
+      "id": 53,
+      "lines": [
+        "چون عمر به سر رسد چه شیرین و چه تلخ",
+        "پیمانه چو پر شود چه بغداد و چه بلخ",
+        "می نوش که بعد از من و تو ماه بسی",
+        "از سَلخ به غُرّه آید از غُرّه به سلخ"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh53",
+      "multipleAttribution": false,
+      "textSha256": "5e396efc79c454632d897e883b45b11c65c940a648d45b98f5c74a715c21b671"
+    },
+    {
+      "id": 54,
+      "lines": [
+        "آنان که محیط فضل و آداب شدند",
+        "در جمع کمال شمع اصحاب شدند",
+        "ره زین شب تاریک نبردند برون",
+        "گفتند فسانه‌ای و در خواب شدند"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh54",
+      "multipleAttribution": false,
+      "textSha256": "e167512d43065684708bdfb2b866ffd88a03e09d8b33d3eb1472f0fd44b60f61"
+    },
+    {
+      "id": 55,
+      "lines": [
+        "آن را که به صحرای علل تاخته‌اند",
+        "بی او همه کارها بپرداخته‌اند",
+        "امروز بهانه‌ای درانداخته‌اند",
+        "فردا همه آن بود که درساخته‌اند"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh55",
+      "multipleAttribution": false,
+      "textSha256": "02e3984ede6ddb026157ae76b195e42f32a12504af6f2dbe7164d1d2f214c7f3"
+    },
+    {
+      "id": 56,
+      "lines": [
+        "آن‌ها که کهن شدند و این‌ها که نُوَند",
+        "هر کس به مراد خویش یک تک بدوند",
+        "این کهنه‌جهان به کس نماند باقی",
+        "رفتند و رویم و دیگر آیند و روند"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh56",
+      "multipleAttribution": false,
+      "textSha256": "c8b0be9ac5b6d0cf6e6c8814a926f5a2ee613ace2f97b06bc6f3081cd5c20330"
+    },
+    {
+      "id": 57,
+      "lines": [
+        "آن‌کس که زمین و چرخ و افلاک نهاد",
+        "بس داغ که او بر دل غمناک نهاد",
+        "بسیار لب چو لعل و زلفین چو مشک",
+        "در طبل زمین و حقهٔ خاک نهاد"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh57",
+      "multipleAttribution": false,
+      "textSha256": "8c522c1091e294b41e7643f4561faecd7833acd2f1e6baf624af94c6f536877d"
+    },
+    {
+      "id": 58,
+      "lines": [
+        "آرند یکی و دیگری بربایند",
+        "بر هیچ‌کسی راز همی‌نگشایند",
+        "ما را ز قضا جز این قدر ننمایند",
+        "پیمانهٔ عمر ماست می‌پیمایند"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh58",
+      "multipleAttribution": false,
+      "textSha256": "0f4db04f3b6d7523d0eb08d78097547827ed2718c4456b006d89bf1d6b84dc60"
+    },
+    {
+      "id": 59,
+      "lines": [
+        "اَجْرام که ساکنانِ این ایوان‌اند",
+        "اسبابِ تَرَدُّدِ خردمندان‌اند",
+        "هان تا سرِ رشتهٔ خرد گم نکنی",
+        "کآنان که مُدَبِّرند سرگردان‌اند"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh59",
+      "multipleAttribution": false,
+      "textSha256": "3ce90deae744a2bb4ce44f138e2ea1893d855b04f78c8a813241d0421e21d730"
+    },
+    {
+      "id": 60,
+      "lines": [
+        "از آمدنم نبود گردون را سود",
+        "وز رفتن من جلال و جاهش نفزود",
+        "وز هیچ کسی نیز دو گوشم نشنود",
+        "کاین آمدن و رفتنم از بهر چه بود"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh60",
+      "multipleAttribution": false,
+      "textSha256": "df48601abd44f62e74a90efc9074f2c3b3960b948c26581e422e00774d596452"
+    },
+    {
+      "id": 61,
+      "lines": [
+        "از رنج کشیدن آدمی حر گردد",
+        "قطره چو کشد حبس صدف در گردد",
+        "گر مال نماند سر بماناد به جای",
+        "پیمانه چو شد تهی دگر پر گردد"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh61",
+      "multipleAttribution": false,
+      "textSha256": "5ab748ec751b392203a3cb030e3c421d3e9ed5de686f3f27e68f65348894246e"
+    },
+    {
+      "id": 62,
+      "lines": [
+        "افسوس که سرمایه ز کف بیرون شد",
+        "وز دستِ اَجَل بسی جگرها خون شد",
+        "کس نآمد از آن جهان که پرسم از وی",
+        "کاحوالِ مسافران دنیا چون شد؟"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh62",
+      "multipleAttribution": false,
+      "textSha256": "62a8b781ab99a36bec4d0db869a28f3f94f6e87bee2306d8b33e3d6fddc43ecd"
+    },
+    {
+      "id": 63,
+      "lines": [
+        "افسوس که نامهٔ جوانی طی شد",
+        "وآن تازه‌بهارِ زندگانی دی شد",
+        "آن مرغِ طَرَب که نام او بود شَباب",
+        "افسوس ندانم که کی آمد کی شد!"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh63",
+      "multipleAttribution": false,
+      "textSha256": "2e40796cb1658e7c2cfeccad6bbc66c7a45fbfa06fef39647de2e032ae7658d7"
+    },
+    {
+      "id": 64,
+      "lines": [
+        "ای بس که نباشیم و جهان خواهد بود",
+        "نی نام ز ما و نی‌ نشان خواهد بود",
+        "زین پیش نبودیم و نَبُد هیچ خِلَل",
+        "زین پس چو نباشیم همان خواهد بود"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh64",
+      "multipleAttribution": false,
+      "textSha256": "2428df6f5f686ffb3582cb8faa08148c1b9331cb93a804e39c08ab67b92f3c18"
+    },
+    {
+      "id": 65,
+      "lines": [
+        "این عقل که در ره سعادت پوید",
+        "روزی صد بار خود تو را می‌گوید",
+        "دریاب تو این یک دم وقتت که نه‌ای",
+        "آن تره که بدروند و دیگر روید"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh65",
+      "multipleAttribution": false,
+      "textSha256": "227720fac41fe302b7c4a15c8c1eb0657eacf9e023b2aeed95ef9c192fc8ccc6"
+    },
+    {
+      "id": 66,
+      "lines": [
+        "این قافلهٔ عمر عجب می‌گذرد",
+        "دریاب دمی که با طرب می‌گذرد",
+        "ساقی غم فردای حریفان چه خوری",
+        "پیش آر پیاله را که شب می‌گذرد"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh66",
+      "multipleAttribution": false,
+      "textSha256": "f04c4cfa704b11e5b144c898089dfdc7b53dbb874fadb7d885843313502215e6"
+    },
+    {
+      "id": 67,
+      "lines": [
+        "بر پشت من از زمانه تو می‌آید",
+        "وز من همه کار نانکو می‌آید",
+        "جان عزم رحیل کرد و گفتم بمرو",
+        "گفتا چه کنم خانه فرومی‌آید"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh67",
+      "multipleAttribution": false,
+      "textSha256": "d175c94e9875361fe25a373257f64d150bddd544339f144b6fa3d25ff9fb7422"
+    },
+    {
+      "id": 68,
+      "lines": [
+        "بر چرخ فلک هیچ کسی چیر نشد",
+        "وز خوردن آدمی زمین سیر نشد",
+        "مغرور بدانی که نخورده‌ست تو را",
+        "تعجیل مکن هم بخورَد دیر نشد"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh68",
+      "multipleAttribution": false,
+      "textSha256": "c80ff16a2db84d767261080cbaea04f882d38dfa451dabc27b8a103bd6783ea9"
+    },
+    {
+      "id": 69,
+      "lines": [
+        "بر چشم تو عالم ارچه می‌آرایند",
+        "مگرای بدان که عاقلان نگرایند",
+        "بسیار چو تو روند و بسیار آیند",
+        "بربای نصیب خویش کت بربایند"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh69",
+      "multipleAttribution": true,
+      "textSha256": "b61e02ed4391f3766a5298bffa6baf955753611a0a361d78372191fb8dce1b32"
+    },
+    {
+      "id": 70,
+      "lines": [
+        "بر من قلم قضا چو بی من رانند",
+        "پس نیک و بدش ز من چرا می‌دانند",
+        "دی بی من و امروز چو دی بی من و تو",
+        "فردا به چه حجتم به داور خوانند"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh70",
+      "multipleAttribution": false,
+      "textSha256": "633ec0fa096022d686b84768b2697435f291436ab8e72aef2fb475500400b160"
+    },
+    {
+      "id": 71,
+      "lines": [
+        "تا چند اسیر رنگ و بو خواهی شد؟",
+        "چند از پی هر زشت و نکو خواهی شد؟",
+        "گر چشمهٔ زمزمی و گر آب حیات",
+        "آخر به دل خاک فروخواهی شد"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh71",
+      "multipleAttribution": false,
+      "textSha256": "24e0002ee3dbaa825a96ee53227c5819fd55a8d84bace3ae2f6f84dbd84dd9f4"
+    },
+    {
+      "id": 72,
+      "lines": [
+        "تا راهِ قلندری نپویی نشود",
+        "رخساره به خونِ دل نشویی نشود",
+        "سودا چه پزی؟ تا که چو دل‌سوختگان",
+        "آزاد به تَرکِ خود نگویی نشود"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh72",
+      "multipleAttribution": false,
+      "textSha256": "809874282f9f62e4c0200156f8affe57fbd307ca4ccd5be7188bfaf62d6e38b6"
+    },
+    {
+      "id": 73,
+      "lines": [
+        "تا زُهْره و مَه در آسمان گشت پدید",
+        "بهتر ز میِ ناب کسی هیچ ندید",
+        "من در عجبم ز می‌فروشان کایشان",
+        "به زآنچه فروشند چه خواهند خرید؟"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh73",
+      "multipleAttribution": false,
+      "textSha256": "bc2e25615a166b117d72485215b62a13e9cc21a19ad5ad0d40b6cfe9145a74a3"
+    },
+    {
+      "id": 74,
+      "lines": [
+        "چون روزی و عمر بیش و کم نتوان کرد",
+        "دل را به کم و بیش دُژَم نتوان کرد",
+        "کارِ من و تو چنان‌که رایِ من و توست",
+        "از موم به دستِ خویش هم نتوان کرد"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh74",
+      "multipleAttribution": false,
+      "textSha256": "a9cc1f4def06a54bdf97780f914d5708ba098832cbd2f87629829893ba15fc6a"
+    },
+    {
+      "id": 75,
+      "lines": [
+        "حیی که به قدرت سر و رو می‌سازد",
+        "همواره همو کار عدو می‌سازد",
+        "گویند قرابه‌گر مسلمان نبود",
+        "او را تو چه گویی که کدو می‌سازد"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh75",
+      "multipleAttribution": false,
+      "textSha256": "d3e041e3d201f96566d4ec4c5d9578673e9ac21df309af498475486885afe1d1"
+    },
+    {
+      "id": 76,
+      "lines": [
+        "در دهر چو آواز گل تازه دهند",
+        "فرمای بتا که می به‌اندازه دهند",
+        "از حور و قصور و ز بهشت و دوزخ",
+        "فارغ بنشین که آن هر آوازه دهند"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh76",
+      "multipleAttribution": false,
+      "textSha256": "d526a05a622295530e902607e33e407ff38012b9711c01e2dc97c987f8846569"
+    },
+    {
+      "id": 77,
+      "lines": [
+        "در دهر هر آن‌که نیم‌نانی دارد",
+        "از بهر نشست آشیانی دارد",
+        "نه خادم کس بود نه مخدوم کسی",
+        "گو شاد بزی که خوش‌جهانی دارد"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh77",
+      "multipleAttribution": true,
+      "textSha256": "dcecca011dd97cf82176b76d54c40285056e0fde6e8958f5994315984a3f0869"
+    },
+    {
+      "id": 78,
+      "lines": [
+        "دهقان قضا بسی چو ما کشت و درود",
+        "غم خوردن بیهوده نمی‌دارد سود",
+        "پر کن قدح می به کفم درنه زود",
+        "تا باز خورم که بودنی‌ها همه بود"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh78",
+      "multipleAttribution": false,
+      "textSha256": "b2346c5aa4bcaf8901d36cb23f010580ee2ae193239eca9f9705a0068eb40d6d"
+    },
+    {
+      "id": 79,
+      "lines": [
+        "روزی‌ست خوش و هوا نه گرم است و نه سرد",
+        "ابر از رخ گلزار همی‌شوید گرد",
+        "بلبل به زبان حال خود با گل زرد",
+        "فریاد همی‌کند که می باید خَورد"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh79",
+      "multipleAttribution": true,
+      "textSha256": "e61c04cf11c53d8e900cdb3f4ce63e37430af9763156884d38668730d68ce51e"
+    },
+    {
+      "id": 80,
+      "lines": [
+        "زآن پیش که بر سرت شبیخون آرند",
+        "فرمای که تا بادهٔ گلگون آرند",
+        "تو زر نه‌ای ای غافل نادان که تو را",
+        "در خاک نهند و باز بیرون آرند"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh80",
+      "multipleAttribution": false,
+      "textSha256": "351830f3a37642864e1b3106e09b0b0fbcdd1074d779adc40647797b347f3a3c"
+    },
+    {
+      "id": 81,
+      "lines": [
+        "عمرت تا کی به خودپرستی گذرد",
+        "یا در پی نیستی و هستی گذرد",
+        "می نوش که عمری که اجل در پی اوست",
+        "آن به که به خواب یا به مستی گذرد"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh81",
+      "multipleAttribution": false,
+      "textSha256": "a30d7ae7923769c0eb41361bd7e4b2badf72dd4a47b218769f72c2600378415e"
+    },
+    {
+      "id": 82,
+      "lines": [
+        "کس مشکل اسرار اجل را نگشاد",
+        "کس یک قدم از دایره بیرون ننهاد",
+        "من می‌نگرم ز مبتدی تا استاد",
+        "عجز است به دست هرکه از مادر زاد"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh82",
+      "multipleAttribution": false,
+      "textSha256": "ef84b9b1c2b3e67e0e40db3ed5e311d24e12b5139421c056bfafb1587862956d"
+    },
+    {
+      "id": 83,
+      "lines": [
+        "کم کن طمع از جهان و می‌زی خرسند",
+        "از نیک و بد زمانه بگسل پیوند",
+        "می در کف و زلف دلبری گیر که زود",
+        "هم بگذرد و نمانَد این روزی چند"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh83",
+      "multipleAttribution": false,
+      "textSha256": "14dc74d210ba13b54d5b8638cccb929feb1122b4b5d899ffb9907c059a1a5239"
+    },
+    {
+      "id": 84,
+      "lines": [
+        "گرچه غم و رنج من درازی دارد",
+        "عیش و طرب تو سرفرازی دارد",
+        "بر هر دو مکن تکیه که دوران فلک",
+        "در پرده هزار گونه بازی دارد"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh84",
+      "multipleAttribution": false,
+      "textSha256": "26eb2a9d2a79f65ee965b7ab3c956ab4d0a3b9d21281e643bf1c7961a85fd77c"
+    },
+    {
+      "id": 85,
+      "lines": [
+        "گردون ز زمین هیچ گلی برنارد",
+        "کش نشکند و هم به زمین نسپارد",
+        "گر ابر چو آب، خاک را بردارد",
+        "تا حشر همه خون عزیزان بارد"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh85",
+      "multipleAttribution": true,
+      "textSha256": "f45a04516994ca72258fcf6958c46f24956c7fdaa643ecf52ba7545f630a32f4"
+    },
+    {
+      "id": 86,
+      "lines": [
+        "گر یک نفست ز زندگانی گذرد",
+        "مگذار که جز به شادمانی گذرد",
+        "هشدار که سرمایهٔ سودای جهان",
+        "عمر است چنان کش گذرانی گذرد"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh86",
+      "multipleAttribution": false,
+      "textSha256": "0b27540bb346939d9f61690306b899b4e7291668f114d4f6da2902e79a01c648"
+    },
+    {
+      "id": 87,
+      "lines": [
+        "گویند بهشت و حورعین خواهد بود",
+        "آنجا می و شیر و انگبین خواهد بود",
+        "گر ما می و معشوق گزیدیم چه باک",
+        "چون عاقبت کار چنین خواهد بود"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh87",
+      "multipleAttribution": true,
+      "textSha256": "862500d42d5f98164490505dcdbfbb0d1692f41253e5878ddea3ce137e2e5a10"
+    },
+    {
+      "id": 88,
+      "lines": [
+        "گویند بهشت و حور و کوثر باشد",
+        "جوی می و شیر و شهد و شکّر باشد",
+        "پر کن قدح باده و بر دستم نه",
+        "نقدی ز هزار نسیه خوش‌تر باشد"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh88",
+      "multipleAttribution": false,
+      "textSha256": "86d0766250ad327beb77e0534db1e2dce64433c8a3b57dd444430633b225f879"
+    },
+    {
+      "id": 89,
+      "lines": [
+        "گویند هر آن کسان که با پرهیزند",
+        "زآن‌سان که بمیرند چنان برخیزند",
+        "ما با می و معشوقه از آنیم مدام",
+        "باشد که به حشرمان چنان انگیزند"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh89",
+      "multipleAttribution": false,
+      "textSha256": "572ac4c7c9887e561425f4dfa42c9145c9695057f91e12a8e58275bcbdbd6b89"
+    },
+    {
+      "id": 90,
+      "lines": [
+        "می خور که ز دل کثرت و قلت ببرد",
+        "و اندیشه هفتاد و دو ملت ببرد",
+        "پرهیز مکن ز کیمیایی که از او",
+        "یک جرعه خوری هزار علت ببرد"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh90",
+      "multipleAttribution": false,
+      "textSha256": "f1c6a872349c27d2971b5f7ef2adc2045a703c4358e9cb3b1d1708f000ed5515"
+    },
+    {
+      "id": 91,
+      "lines": [
+        "هر راز که اندر دل دانا باشد",
+        "باید که نهفته‌تر ز عنقا باشد",
+        "کاندر صدف از نهفتگی گردد دُر",
+        "آن قطره که رازِ دلِ دریا باشد"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh91",
+      "multipleAttribution": false,
+      "textSha256": "94746d13866f568f1c60e064df9129b6c1d9e35462624019710080f520fad576"
+    },
+    {
+      "id": 92,
+      "lines": [
+        "هر صبح که روی لاله شبنم گیرد",
+        "بالای بنفشه در چمن خم گیرد",
+        "انصاف مرا ز غنچه خوش می‌آید",
+        "کاو دامن خویشتن فراهم گیرد"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh92",
+      "multipleAttribution": false,
+      "textSha256": "5b504bd9ae71e268d369d98d62eb611b31036a9c579da90e9c9eaedb0ba2b2cd"
+    },
+    {
+      "id": 93,
+      "lines": [
+        "هرگز دل من ز علم محروم نشد",
+        "کم ماند ز اسرار که معلوم نشد",
+        "هفتاد و دو سال فکر کردم شب و روز",
+        "معلومم شد که هیچ معلوم نشد"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh93",
+      "multipleAttribution": true,
+      "textSha256": "99c37e32805ceadc47010b7bcf953c953eb91638db926bb3543733b84e21293e"
+    },
+    {
+      "id": 94,
+      "lines": [
+        "هم دانهٔ امید به خرمن ماند",
+        "هم باغ و سرای بی تو و من ماند",
+        "سیم و زر خویش از درمی تا به جوی",
+        "با دوست بخور گرنه به دشمن ماند"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh94",
+      "multipleAttribution": false,
+      "textSha256": "ba050006741888064fdd0026e80b4802ae9c01002285de98aab62e1848597a92"
+    },
+    {
+      "id": 95,
+      "lines": [
+        "یاران موافق همه از دست شدند",
+        "در پای اجل یکان‌یکان پست شدند",
+        "خوردیم ز یک شراب در مجلس عمر",
+        "دوری دو سه پیشتر ز ما مست شدند"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh95",
+      "multipleAttribution": false,
+      "textSha256": "3e96d0dffb538f676c9ad7749b9412992ff97ad80cf79774f604d2ad1401d063"
+    },
+    {
+      "id": 96,
+      "lines": [
+        "یک جام شراب صد دل و دین ارزد",
+        "یک جرعهٔ می مملکت چین ارزد",
+        "جز بادهٔ لعل نیست در روی زمین",
+        "تلخی که هزار جان شیرین ارزد"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh96",
+      "multipleAttribution": false,
+      "textSha256": "d8a97ef26dced1b38cb66afc3dcc9ecafdb88792876d9aecfd080113d1af3f4f"
+    },
+    {
+      "id": 97,
+      "lines": [
+        "یک قطرهٔ آب بود با دریا شد",
+        "یک ذرهٔ خاک با زمین یکتا شد",
+        "آمد شدن تو اندر این عالم چیست",
+        "آمد مگسی پدید و ناپیدا شد"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh97",
+      "multipleAttribution": false,
+      "textSha256": "0e5f8b9652dc30874fa0d2c5a53400c1b0b5eba355656dd9f3279ed4bcb2eadd"
+    },
+    {
+      "id": 98,
+      "lines": [
+        "یک نان به دو روز اگر بود حاصل مرد",
+        "از کوزه شکسته‌ای دمی آبی سرد",
+        "مأمور کم از خودی چرا باید بود",
+        "یا خدمت چون خودی چرا باید کرد"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh98",
+      "multipleAttribution": false,
+      "textSha256": "de895611dbe70e9c79b2639b01241a9a539aaf770ea1729d86b22f123075544a"
+    },
+    {
+      "id": 99,
+      "lines": [
+        "آن لعل در آبگینهٔ ساده بیار",
+        "وآن محرم و مونس هر آزاده بیار",
+        "چون می‌دانی که مدت عالم خاک",
+        "باد است که زود بگذرد باده بیار"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh99",
+      "multipleAttribution": false,
+      "textSha256": "8b74ca7650cc674658ace24a9998abb4369f38898eca16fde776c3b89127ebb3"
+    },
+    {
+      "id": 100,
+      "lines": [
+        "از بودنی ای دوست چه داری تیمار",
+        "وز فکرت بیهوده دل و جان افکار",
+        "خرم بزی و جهان به شادی گذران",
+        "تدبیر نه با تو کرده‌اند اول کار"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh100",
+      "multipleAttribution": false,
+      "textSha256": "c0d5c56c043ddb8b21b5dde15de1904cae0946f137bf9c8b3d82b12f5564564a"
+    },
+    {
+      "id": 101,
+      "lines": [
+        "افلاک که جز غم نفزایند دگر",
+        "ننهند به جا تا نربایند دگر",
+        "ناآمدگان اگر بدانند که ما",
+        "از دهر چه می‌کشیم نایند دگر"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh101",
+      "multipleAttribution": false,
+      "textSha256": "197669dcd962c9306b9f65cd64e445e30f1c10221938ef4c00a1d269943612bd"
+    },
+    {
+      "id": 102,
+      "lines": [
+        "ای دل غم این جهان فرسوده مخور",
+        "بیهوده نه‌ای غمان بیهوده مخور",
+        "چون بوده گذشت و نیست نابوده پدید",
+        "خوش باش غمِ بوده و نابوده مخور"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh102",
+      "multipleAttribution": true,
+      "textSha256": "b4e8395bd5fd00218b85ce0663207a350fbd579f969732b563de54e9f610c528"
+    },
+    {
+      "id": 103,
+      "lines": [
+        "ای دل همه اسباب جهان خواسته گیر",
+        "باغ طربت به سبزه آراسته گیر",
+        "و‌آنگاه بر آن سبزه شبی چون شبنم",
+        "بنشسته و بامداد برخاسته گیر"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh103",
+      "multipleAttribution": false,
+      "textSha256": "668c367617e6e652967f8789844e1dfe89ba32e5f36aeb7f386fe1ba935f6e9c"
+    },
+    {
+      "id": 104,
+      "lines": [
+        "این اهل قبور خاک گشتند و غبار",
+        "هر ذره ز هر ذره گرفتند کنار",
+        "آه این چه شراب است که تا روز شمار",
+        "بیخود شده و بی‌خبرند از همه کار"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh104",
+      "multipleAttribution": true,
+      "textSha256": "beea85b16eedfd1fef123c2a14b2da7eec3aeb5833978f8bb61c3294393a9266"
+    },
+    {
+      "id": 105,
+      "lines": [
+        "خشت سر خُم ز ملکت جم خوشتر",
+        "بوی قدح از غذای مریم خوشتر",
+        "آه سحری ز سینهٔ خَمّاری",
+        "از نالهٔ بوسعید و ادهم خوشتر"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh105",
+      "multipleAttribution": false,
+      "textSha256": "1d6a60feaaff28199ad273b8f83d7f2f8d28fbff62808f8f972c8b11ae5509cc"
+    },
+    {
+      "id": 106,
+      "lines": [
+        "در دایرهٔ سپهرِ ناپیدا غور",
+        "جامی‌ست که جمله را چشانند به دور",
+        "نوبت چو به دورِ تو رسد آه مکن",
+        "می نوش به خوشدلی که دور است نه جور"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh106",
+      "multipleAttribution": false,
+      "textSha256": "0ae94ef770b909f04b218282f315ef2a21eee6d2dd3a42704700c0a7b48d9992"
+    },
+    {
+      "id": 107,
+      "lines": [
+        "دی کوزه‌گری بدیدم اندر بازار",
+        "بر پاره گلی لگد همی زد بسیار",
+        "وآن گل به زبان حال با او می‌گفت",
+        "من همچو تو بوده‌ام مرا نیکودار"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh107",
+      "multipleAttribution": false,
+      "textSha256": "40e94cbe459f37a4ab75aa58fee740b2e395899801da11084c910e3dba24b57c"
+    },
+    {
+      "id": 108,
+      "lines": [
+        "زآن می که حیات جاودانیست بخور",
+        "سرمایه لذت جوانی است بخور",
+        "سوزنده چو آتش است لیکن غم را",
+        "سازنده چو آب زندگانی است بخور"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh108",
+      "multipleAttribution": false,
+      "textSha256": "ec525f448a2e21c05570767b6d20dfdb7b8bc0c061d55498071596025c5e9916"
+    },
+    {
+      "id": 109,
+      "lines": [
+        "گر باده خوری تو با خردمندان خور",
+        "یا با صنمی لاله رخی خندان خور",
+        "بسیار مخور ورد مکن فاش مساز",
+        "اندک خور و گهگاه خور و پنهان خور"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh109",
+      "multipleAttribution": false,
+      "textSha256": "683317dc2e8909ea24d6d3e4737f328f53dcab982eb6d829d7b8c38e0dd73275"
+    },
+    {
+      "id": 110,
+      "lines": [
+        "وقت سحر است خیز ای طرفه پسر",
+        "پر بادهٔ لعل کن بلورین ساغر",
+        "کاین یک‌دَم عاریت در این کنج فنا",
+        "بسیار بجویی و نیابی دیگر"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh110",
+      "multipleAttribution": false,
+      "textSha256": "8b619dee0cb1c5d908e3e588f84f6b766fbea9c1330abbae3e2bbcd481399960"
+    },
+    {
+      "id": 111,
+      "lines": [
+        "از جملهٔ رفتگان این راه دراز",
+        "بازآمده کیست تا به ما گوید راز!؟",
+        "پس بر سر این دو راههٔ آز و نیاز",
+        "تا هیچ نمانی که نمی‌آیی باز"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh111",
+      "multipleAttribution": false,
+      "textSha256": "9c61719201f6052903f904c4f927fff2f629fe6c789a5940c9f999e47a972fa9"
+    },
+    {
+      "id": 112,
+      "lines": [
+        "ای پیر خردمند پگه‌تر برخیز",
+        "وآن کودک خاکبیز را بنگر تیز",
+        "پندش ده گو که نرم نرمک می‌بیز",
+        "مغز سر کیقباد و چشم پرویز"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh112",
+      "multipleAttribution": false,
+      "textSha256": "fe479216104048847756d2ac937ac33f0d5790be1447a14741db0873e72e31aa"
+    },
+    {
+      "id": 113,
+      "lines": [
+        "وقت سحر است خیز ای مایهٔ ناز",
+        "نرمک نرمک باده خور و چنگ نواز",
+        "کآنها که به جایند نپایند بسی",
+        "وآنها که شدند کس نمی‌آید باز"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh113",
+      "multipleAttribution": false,
+      "textSha256": "a67c46f7e96f3abe60488d1af02a577defd2558464821ab953e478e73b35c89d"
+    },
+    {
+      "id": 114,
+      "lines": [
+        "مرغی دیدم نشسته بر بارهٔ طوس",
+        "در پیش نهاده کله کیکاووس",
+        "با کله همی‌گفت که افسوس افسوس",
+        "کو بانگ جرس‌ها و کجا ناله کوس‌‌!؟"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh114",
+      "multipleAttribution": false,
+      "textSha256": "ed4d573531b6ecde412f406bb5304e0e68a6c66c3c299aa89cf3578cb8b79091"
+    },
+    {
+      "id": 115,
+      "lines": [
+        "جامی است که عقل آفرین می‌زندش",
+        "صد بوسه ز مهر بر جبین می‌زندش",
+        "این کوزه‌گر دهر چنین جام لطیف",
+        "می‌سازد و باز بر زمین می‌زندش"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh115",
+      "multipleAttribution": false,
+      "textSha256": "d3392d972179eafe0666a17f57ff3cfb6abcefd7c0ed49c750a1680ae94b8211"
+    },
+    {
+      "id": 116,
+      "lines": [
+        "خیام اگر ز باده مستی خوش باش",
+        "با ماهرخی اگر نشستی خوش باش",
+        "چون عاقبت کار جهان نیستی اَست",
+        "انگار که نیستی چو هستی خوش باش"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh116",
+      "multipleAttribution": false,
+      "textSha256": "247ee0bd08e6ba769648268eec4adf60c1a33a6e1172f5674aced21d77c95127"
+    },
+    {
+      "id": 117,
+      "lines": [
+        "در کارگه کوزه‌گری رفتم دوش",
+        "دیدم دو هزار کوزه گویا و خموش",
+        "ناگاه یکی کوزه برآورد خروش",
+        "کو کوزه‌گر و کوزه‌خر و کوزه فروش!"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh117",
+      "multipleAttribution": false,
+      "textSha256": "6328f12f67358d2958430cac2035b73e6e31c124a67a59834bde2177b048b055"
+    },
+    {
+      "id": 118,
+      "lines": [
+        "ایام زمانه از کسی دارد ننگ",
+        "کو در غم ایام نشیند دلتنگ",
+        "می خور تو در آبگینه با نالهٔ چنگ",
+        "زان پیش که آبگینه آید بر سنگ"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh118",
+      "multipleAttribution": false,
+      "textSha256": "8b42c05e1ed900aa4a71a71bc54b6a2c89d64113c317fa4ed431aebad094500f"
+    },
+    {
+      "id": 119,
+      "lines": [
+        "از جرم گِلِ سیاه، تا اوج زحل",
+        "کردم همه مشکلاتِ کلی را حل",
+        "بگشادم بندهای مشکل به حِیَل",
+        "هر بند گشاده شد بجز بند اَجل"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh119",
+      "multipleAttribution": false,
+      "textSha256": "666a1a34fc72ac0fd37d360bcd849cd8a25556558e9b077dcf89a97992554875"
+    },
+    {
+      "id": 120,
+      "lines": [
+        "با سرو قدی تازه‌تر از خرمن گل",
+        "از دست منه جام می و دامن گل",
+        "زان پیش که ناگه شود از باد اجل",
+        "پیراهن عمر ما چو پیراهن گل"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh120",
+      "multipleAttribution": false,
+      "textSha256": "cb2f4793a7c7dd14549e07983d31df4a1b69de6fbff28e0780ad9b7b002ee0f8"
+    },
+    {
+      "id": 121,
+      "lines": [
+        "ای دوست بیا تا غمِ فردا نخوریم",
+        "وین یک دمِ عمر را غنیمت شمریم",
+        "فردا که ازین دیرِ فنا درگذریم",
+        "با هفت‌هزارسالگان سربه‌سریم"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh121",
+      "multipleAttribution": false,
+      "textSha256": "c42161770881af0133d1de1b7958fcc9907cf8f50f4ee89aca9fb3cb6da00833"
+    },
+    {
+      "id": 122,
+      "lines": [
+        "این چرخ فلک که ما در او حیرانیم",
+        "فانوس خیال از او مثالی دانیم",
+        "خورشید چراغ‌دان و عالم فانوس",
+        "ما چون صوریم کاندر او حیرانیم"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh122",
+      "multipleAttribution": false,
+      "textSha256": "9834f88861681992837ec4add2863e7fed1de20b78dea3e855875bad9d70c2ae"
+    },
+    {
+      "id": 123,
+      "lines": [
+        "برخیز ز خواب تا شرابی بخوریم",
+        "زان پیش که از زمانه تابی بخوریم",
+        "کاین چرخ ستیزه‌روی ناگه روزی",
+        "چندان ندهد زمان که آبی بخوریم"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh123",
+      "multipleAttribution": false,
+      "textSha256": "2f31a40bd4b705bbabb23298cd28854f47edc696d90d9039d0d8738e7db1ea3f"
+    },
+    {
+      "id": 124,
+      "lines": [
+        "برخیزم و عزمِ بادهٔ ناب کنم",
+        "رنگِ رخِ خود به رنگ عنّاب کنم",
+        "این عقل فضول‌پیشه را مُشتی مِی",
+        "بر روی زنم چنان که در خواب کنم"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh124",
+      "multipleAttribution": false,
+      "textSha256": "36909241e8e148e6d68822b223ca8e41b9bed638f1ecc76e5e9ecb2fd85ccc86"
+    },
+    {
+      "id": 125,
+      "lines": [
+        "بر مفرش خاک، خفتگان می‌بینم",
+        "در زیرِ زمین، نهفتگان می‌بینم",
+        "چندان که به صحرای عدم می‌نگرم",
+        "ناآمدگان و رفتگان می‌بینم"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh125",
+      "multipleAttribution": true,
+      "textSha256": "2c21e1dc6044111bf7ef5fd9aa87fb5108a853251aa83e3b1d36be0d432f3707"
+    },
+    {
+      "id": 126,
+      "lines": [
+        "تا چند اسیر عقل هر روزه شویم",
+        "در دهر چه صد ساله چه یکروزه شویم",
+        "دردِه تو به کاسه می از آن پیش که ما",
+        "در کارگه کوزه‌گران کوزه شویم"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh126",
+      "multipleAttribution": false,
+      "textSha256": "4dd751c22a3500c55436fb32f4e468f3d51a0dd2f901c0c74bfe55131629e964"
+    },
+    {
+      "id": 127,
+      "lines": [
+        "چون نیست مقام ما در این دهر مقیم",
+        "پس بی می و معشوق خطائیست عظیم",
+        "تا کی ز قدیم و محدث امیدم و بیم",
+        "چون من رفتم جهان چه محدث چه قدیم"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh127",
+      "multipleAttribution": false,
+      "textSha256": "8468895ae543c9e51934c18bac192aea5f6eca3c703377de29b48604fed3ab7f"
+    },
+    {
+      "id": 128,
+      "lines": [
+        "خورشید به گِل نَهُفت می‌نتوانم",
+        "و اسرار زمانه گفت می‌نتوانم",
+        "از بحر تفکرم برآورد خرد",
+        "دُرّی که ز بیم سُفت می‌نتوانم"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh128",
+      "multipleAttribution": false,
+      "textSha256": "0d16aaf170a29406a4aefdd48564b5c1649cf0cddceb94ee06b4ed7a80fa663b"
+    },
+    {
+      "id": 129,
+      "lines": [
+        "دشمن به غلط گفت که من فلسفی‌ام",
+        "ایزد داند که آنچه او گفت نی‌ام",
+        "لیکن چو در این غم‌آشیان آمده‌ام",
+        "آخر کم از آنکه من بدانم که کی‌ام"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh129",
+      "multipleAttribution": false,
+      "textSha256": "62fa635f34dc3c9682d2c453f0d670406257c7a1a589d0ec0067b634d7ec0c65"
+    },
+    {
+      "id": 130,
+      "lines": [
+        "ماییم که اصلِ شادی و کانِ غمیم",
+        "سرمایهٔ دادیم و نهادِ ستمیم",
+        "پستیم و بلندیم و کمالیم و کمیم",
+        "آئینهٔ زنگ خورده و جام جمیم"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh130",
+      "multipleAttribution": false,
+      "textSha256": "0a2c898bf200701b881305658996452e3e8751318eecf7ffa36dc7df884cb9f9"
+    },
+    {
+      "id": 131,
+      "lines": [
+        "من می نه ز بهر تنگدستی نخورم",
+        "یا از غم رسوایی و مستی نخورم",
+        "من می ز برای خوشدلی می‌خوردم",
+        "اکنون که تو بر دلم نشستی نخورم"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh131",
+      "multipleAttribution": false,
+      "textSha256": "6f18418fba320e19222ea3947140bf026a4efc4dff80c741ebe78244a161c628"
+    },
+    {
+      "id": 132,
+      "lines": [
+        "من بی می ناب زیستن نتوانم",
+        "بی باده کشید بار تن نتوانم",
+        "من بنده آن دمم که ساقی گوید",
+        "یک جام دگر بگیر و من نتوانم"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh132",
+      "multipleAttribution": false,
+      "textSha256": "2f9b5ebfa8267b9e740d5c4b200b3940cf941e58cf8477a9040ac2e5dab53fb9"
+    },
+    {
+      "id": 133,
+      "lines": [
+        "هر یک چندی یکی برآید که منم",
+        "با نعمت و با سیم و زر آید که منم",
+        "چون کارک او نظام گیرد روزی",
+        "ناگه اجل از کمین برآید که منم"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh133",
+      "multipleAttribution": false,
+      "textSha256": "0fed52734771a1f16ddd4deb24b1f88ed36f770351ab044b4e1d79d87f5d1659"
+    },
+    {
+      "id": 134,
+      "lines": [
+        "یک چند به کودکی به استاد شدیم",
+        "یک چند به استادی خود شاد شدیم",
+        "پایان سخن شنو که ما را چه رسید",
+        "از خاک در آمدیم و بر باد شدیم"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh134",
+      "multipleAttribution": true,
+      "textSha256": "d2c1f8b540b9cb6cf9775cef632f2e2baf70eef7e9cec2424131d2bfe1c139da"
+    },
+    {
+      "id": 135,
+      "lines": [
+        "یک روز ز بند عالم آزاد نیم",
+        "یک دم زدن از وجود خود شاد نیم",
+        "شاگردی روزگار کردم بسیار",
+        "در کار جهان هنوز استاد نیم"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh135",
+      "multipleAttribution": false,
+      "textSha256": "f63dbddef32ad531c0cd53610def655423cf8a303fdf86cbc385d4839e44bf09"
+    },
+    {
+      "id": 136,
+      "lines": [
+        "از دی که گذشت هیچ از او یاد مکن",
+        "فردا که نیامده‌ست فریاد مکن",
+        "بر نامده و گذشته بنیاد مکن",
+        "حالی خوش باش و عمر بر باد مکن"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh136",
+      "multipleAttribution": false,
+      "textSha256": "4cc83677ac9ecda99c245cb92e0c2b43c348316bd439ff551a76465d95eba926"
+    },
+    {
+      "id": 137,
+      "lines": [
+        "ای دیده اگر کور نئی گور ببین",
+        "وین عالم پر فتنه و پر شور ببین",
+        "شاهان و سران و سروران زیر گلند",
+        "روهای چو مه در دهن مور ببین"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh137",
+      "multipleAttribution": false,
+      "textSha256": "0c68fce705e1090b11e17c74a0e9fc33b0a5afba805b0da6636f4c59c46b3516"
+    },
+    {
+      "id": 138,
+      "lines": [
+        "برخیز و مخور غم جهان گذران",
+        "بنشین و دمی به شادمانی گذران",
+        "در طبع جهان اگر وفایی بودی",
+        "نوبت به تو خود نیامدی از دگران"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh138",
+      "multipleAttribution": true,
+      "textSha256": "2f71f262a79edb472033b72b01690064a0614938ac3a1ec8b597a2cab7ebec21"
+    },
+    {
+      "id": 139,
+      "lines": [
+        "چون حاصل آدمی در این شورستان",
+        "جز خوردن غصه نیست تا کندن جان",
+        "خرم دل آنکه زین جهان زود برفت",
+        "وآسوده کسی که خود نیامد به جهان"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh139",
+      "multipleAttribution": false,
+      "textSha256": "a4a157df599a58fe2ae364fd23b0e16a8fadd9cfc8da84311b14ddc3c675e028"
+    },
+    {
+      "id": 140,
+      "lines": [
+        "رفتم که در این منزلِ بیداد بُدَن",
+        "در دست نخواهد بجز از باد بُدَن",
+        "آن را باید به مرگِ من شاد بُدَن",
+        "کز دستِ اجل تواند آزاد بُدَن"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh140",
+      "multipleAttribution": false,
+      "textSha256": "bfef96464f2e6e73ab5479c8cf9a7cf296648aadf2c9aa63f27179ab7b7628a7"
+    },
+    {
+      "id": 141,
+      "lines": [
+        "رندی دیدم نشسته بر خنگ زمین",
+        "نه کفر و نه اسلام و نه دنیا و نه دین",
+        "نه حق نه حقیقت نه شریعت نه یقین",
+        "اندر دو جهان که را بود زهره این"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh141",
+      "multipleAttribution": true,
+      "textSha256": "36b42f69e9b67781e1f5b6c0be5f2c3e0fc3f8edcd38660fd78e05c6641e1a95"
+    },
+    {
+      "id": 142,
+      "lines": [
+        "قانع به یک استخوان چو کرکس بودن",
+        "به زآنکه طُفیلِ خوانِ ناکس بودن",
+        "با نانِ جُوینِ خویش حَقّا که بِه است",
+        "کآلوده و پالودهٔ هر خَس بودن"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh142",
+      "multipleAttribution": false,
+      "textSha256": "2e8dabccf7efd5fdf65aec4737396c7ce5b8c0cbd1f878688f6591d958930e4b"
+    },
+    {
+      "id": 143,
+      "lines": [
+        "قومی متفکرند اندر ره دین",
+        "قومی به گمان فتاده در راه یقین",
+        "می‌ترسم از آن که بانگ آید روزی",
+        "کای بی‌خبران راه نه آن است و نه این"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh143",
+      "multipleAttribution": true,
+      "textSha256": "6636f19461ec5846096a85226fa77227878704fc96fb8d89b594562ecbc22251"
+    },
+    {
+      "id": 144,
+      "lines": [
+        "گاوی‌ست در آسمان و نامش، پروین",
+        "یک گاوِ دِگَر نَهُفته در زیرِ زمین",
+        "چَشمِ خِرَدَت باز کُن از رویِ یَقین",
+        "زیر و زِبَرِ دو گاو، مُشتی خَر بین"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh144",
+      "multipleAttribution": false,
+      "textSha256": "364ded3fd7e0a4c95f9dd477b4d4e49e151351721a3f663923387372941bbfc7"
+    },
+    {
+      "id": 145,
+      "lines": [
+        "گر بر فَلَکَم دست بُدی چون یَزدان",
+        "برداشتَمی من این فَلَک را زِ میان",
+        "اَز نو فَلَکی دِگَر چنان ساختَمی",
+        "کآزاده به‌ کامِ دل رسیدی آسان"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh145",
+      "multipleAttribution": false,
+      "textSha256": "3ffd6fd6d1a026c0e486d4f75d657b30f8e030b59568aa3429f116a5ba06dab4"
+    },
+    {
+      "id": 146,
+      "lines": [
+        "مشنو سخن از زمانه ساز آمدگان",
+        "می خواه مروق به طراز آمدگان",
+        "رفتند یکان یکان فراز آمدگان",
+        "کس می‌ندهد نشان ز بازآمدگان"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh146",
+      "multipleAttribution": false,
+      "textSha256": "ef36a0d2d78ea895cebff768e59fbcec4182113a857800cc72e3cd1469d4076f"
+    },
+    {
+      "id": 147,
+      "lines": [
+        "می خوردن و گرد نیکوان گردیدن",
+        "به زآن‌ که به زرق زاهدی ورزیدن",
+        "گر عاشق و مست دوزخی خواهد بود",
+        "پس روی بهشت کس نخواهد دیدن"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh147",
+      "multipleAttribution": false,
+      "textSha256": "5e33d677891632f348a0e4265a90f32a1ea2e03de335631fd62aac18dc691933"
+    },
+    {
+      "id": 148,
+      "lines": [
+        "نتوان دل شاد را به غم فرسودن",
+        "وقت خوش خود به سنگ محنت سودن",
+        "کس غیب چه داند که چه خواهد بودن",
+        "مِیْ باید و معشوق و به کام آسودن"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh148",
+      "multipleAttribution": false,
+      "textSha256": "85bed0ba4d3b814b96717cdd494a7dfbc2d38e085396aecfb10fae04000fc459"
+    },
+    {
+      "id": 149,
+      "lines": [
+        "آن قصر که با چرخ همی‌ زد پهلو",
+        "بر درگه آن شهان نهادندی رو",
+        "دیدیم که بر کنگره‌اش فاخته‌ای",
+        "بنشسته همی‌ گفت که کوکو کوکو"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh149",
+      "multipleAttribution": false,
+      "textSha256": "aa97733c6a2343d639818bfb1d7be8944877c63d4a4222b27a72f07702fcf8a3"
+    },
+    {
+      "id": 150,
+      "lines": [
+        "از آمدن و رفتن ما سودی کو؟",
+        "وز تار امید عمر ما پودی کو؟",
+        "چندین سر و پای نازنینان جهان",
+        "می‌سوزد و خاک می‌شود دودی کو؟"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh150",
+      "multipleAttribution": false,
+      "textSha256": "b8d893efea9e9c23d835c71e586d681e7f2058bc63843840b6dbf2ee5b95dd19"
+    },
+    {
+      "id": 151,
+      "lines": [
+        "از تن چو برفت جان پاک من و تو",
+        "خشتی دو نهند بر مغاک من و تو",
+        "وآنگاه برای خشت گور دگران",
+        "در کالبدی کشند خاک من و تو"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh151",
+      "multipleAttribution": false,
+      "textSha256": "0f310ecb1a16576b0ac297b1364f009fdad0e0383d7b9fd3c8f3bc37f74dadef"
+    },
+    {
+      "id": 152,
+      "lines": [
+        "می‌ خور که فلک بهر هلاک من و تو",
+        "قصدی دارد به جان پاک من و تو",
+        "در سبزه نشین و می روشن می‌خور",
+        "کاین سبزه بسی دمد ز خاک من و تو"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh152",
+      "multipleAttribution": true,
+      "textSha256": "3aa8b1209bd579b9f22aa0b2da654884f8409cd0071840337880a2653517e84a"
+    },
+    {
+      "id": 153,
+      "lines": [
+        "از هرچه بجز می است کوتاهی به",
+        "می هم ز کف بتان خرگاهی به",
+        "مستی و قلندری و گمراهی به",
+        "یک جرعه می ز ماه تا ماهی به"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh153",
+      "multipleAttribution": false,
+      "textSha256": "47c2e62abbe57694b3fb21956b9594b202596d27c94fc71a91eda24308e4d528"
+    },
+    {
+      "id": 154,
+      "lines": [
+        "بنگر ز صبا دامن گل چاک شده",
+        "بلبل ز جمال گل طربناک شده",
+        "در سایه گل نشین که بسیار این گل",
+        "در خاک فرو ریزد و ما خاک شده"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh154",
+      "multipleAttribution": true,
+      "textSha256": "a8fd9042ca7d8d9c997b3b84b0a80214f9afb1f42944defb7274c4f5e8ea2e0e"
+    },
+    {
+      "id": 155,
+      "lines": [
+        "تا کی غم آن خورم که دارم یا نه",
+        "وین عمر به خوشدلی گذارم یا نه",
+        "پر کن قدح باده که معلومم نیست",
+        "کاین دم که فرو برم برآرم یا نه"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh155",
+      "multipleAttribution": false,
+      "textSha256": "8bedc211402d754a7b236936f979cca5e8463c44c60c69cfe99a8f4463a67cb9"
+    },
+    {
+      "id": 156,
+      "lines": [
+        "یک جُرعه میِ کُهَن ز مُلکی نو به",
+        "وَز هر چه نه مِی طریق بیرون شو به",
+        "دَر دَست به از تخت فریدون صد بار",
+        "خشتِ سَرِ خُم زِ مُلکِ کیخسرو به"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh156",
+      "multipleAttribution": false,
+      "textSha256": "ec68b965237f0246fb52ec991a125b658f5bab6052eb1e683773474741844bf4"
+    },
+    {
+      "id": 157,
+      "lines": [
+        "آن مایه ز دنیا که خوری یا پوشی",
+        "معذوری اگر در طلبش می‌کوشی",
+        "باقی همه رایگان نیرزد‌، هُش دار‌!",
+        "تا عمر گران‌بها بدان نفروشی"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh157",
+      "multipleAttribution": false,
+      "textSha256": "a431e1b20224dd1ffed9bf93811b8fef7d7fc7a7136b6648acbc4a2b449dc921"
+    },
+    {
+      "id": 158,
+      "lines": [
+        "از آمدن بهار و از رفتن دی",
+        "اوراق وجود ما همی گردد طی",
+        "می خور! مخور اندوه که فرمود حکیم",
+        "غمهای جهان چو زهر و تریاقش می"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh158",
+      "multipleAttribution": false,
+      "textSha256": "c93ff0f7bcefe640a1fd68caa03eb9b8e740761f9d698ec31243b8d0dbd22e7c"
+    },
+    {
+      "id": 159,
+      "lines": [
+        "از کوزه‌گری کوزه خریدم باری",
+        "آن کوزه سخن گفت ز هر اسراری",
+        "شاهی بودم که جام زرینم بود",
+        "اکنون شده‌ام کوزه هر خماری"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh159",
+      "multipleAttribution": false,
+      "textSha256": "e3a44c63eaf17cc5fe4fb1b0ff24d231cac5a1b359f5141ebdb5b356fd149718"
+    },
+    {
+      "id": 160,
+      "lines": [
+        "ای آنکه نتیجهٔ چهار و هفتی",
+        "وز هفت و چهار دایم اندر تفتی",
+        "می خور که هزار بار بیشت گفتم",
+        "باز آمدنت نیست چو رفتی رفتی"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh160",
+      "multipleAttribution": false,
+      "textSha256": "8ad6d9ffe9afdf7afe9bd8e332b1b706743ad48c8c86fd888d9c991ddb49444e"
+    },
+    {
+      "id": 161,
+      "lines": [
+        "ای دل تو به اسرار معما نرسی",
+        "در نکته زیرکان دانا نرسی",
+        "اینجا به می لعل بهشتی می‌ساز",
+        "کانجا که بهشت است رسی یا نرسی"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh161",
+      "multipleAttribution": false,
+      "textSha256": "6d0a422f4b25854f70fe86270827cc56fe443e9b774830d5c2720dd408ef1b7c"
+    },
+    {
+      "id": 162,
+      "lines": [
+        "ای دوست حقیقت شنو از من سخنی",
+        "با بادهٔ لعل باش و با سیم تنی",
+        "که‌آنکس که جهان کرد فراغت دارد",
+        "از سبلت چون تویی و ریش چو منی"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh162",
+      "multipleAttribution": false,
+      "textSha256": "e15fc1789013ccbb58c4cca201d3ee792f477b00ad07a95d427f5b078f2751cb"
+    },
+    {
+      "id": 163,
+      "lines": [
+        "ای کاش که جای آرمیدن بودی",
+        "یا این ره دور را رسیدن بودی",
+        "کاش از پی صد هزار سال از دل خاک",
+        "چون سبزه امید بر دمیدن بودی"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh163",
+      "multipleAttribution": false,
+      "textSha256": "2b12df7f125e944f66b4697d061e9b0fc3f9eaa07b77e74edd9c02d8650c475b"
+    },
+    {
+      "id": 164,
+      "lines": [
+        "بر سنگ زدم دوش سبوی کاشی",
+        "سرمست بدم که کردم این عیاشی",
+        "با من به زبان حال می‌گفت سبو",
+        "من چون تو بدم تو نیز چون من باشی"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh164",
+      "multipleAttribution": false,
+      "textSha256": "df307ce85c6e0a4ed665199b8ebc3f11d390d747b47b7bc4296c1db7f1a1ce0a"
+    },
+    {
+      "id": 165,
+      "lines": [
+        "بر شاخ امید اگر بری یافتمی",
+        "هم رشته خویش را سری یافتمی",
+        "تا چند ز تنگنای زندان وجود",
+        "ای کاش سوی عدم دری یافتمی"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh165",
+      "multipleAttribution": false,
+      "textSha256": "6aded82742af1bed3afdaf9aac6867c8e3aeec5a96e3d165e3805445aee55919"
+    },
+    {
+      "id": 166,
+      "lines": [
+        "بر گیر پیاله و سبو ای دلجوی",
+        "فارغ بنشین به کشتزار و لب جوی",
+        "بس شخص عزیز را که چرخ بدخوی",
+        "صد بار پیاله کرد و صد بار سبوی"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh166",
+      "multipleAttribution": false,
+      "textSha256": "d0521fd7d52e0e3b08a8d51bea2b5f4ab378e18c7c8c665d269b63dac3a46874"
+    },
+    {
+      "id": 167,
+      "lines": [
+        "پیری دیدم به خانهٔ خماری",
+        "گفتم نکنی ز رفتگان اخباری",
+        "گفتا می خور که همچو ما بسیاری",
+        "رفتند و خبر باز نیامد باری"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh167",
+      "multipleAttribution": false,
+      "textSha256": "ec1277f304377ac2fd6d91fea3f62a64e4d33b1820d40d54d38d67133ecf1b22"
+    },
+    {
+      "id": 168,
+      "lines": [
+        "تا چند حدیث پنج و چار ای ساقی",
+        "مشکل چه یکی چه صد هزار ای ساقی",
+        "خاکیم همه چنگ بساز ای ساقی",
+        "بادیم همه باده بیار ای ساقی"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh168",
+      "multipleAttribution": false,
+      "textSha256": "571d06aa4b8eab60832bd851e3671b2ceccd0ed56ddff51af2cdf60a97be4ef3"
+    },
+    {
+      "id": 169,
+      "lines": [
+        "چندان که نگاه می‌کنم هر سویی",
+        "در باغ روان است ز کوثر جویی",
+        "صحرا چو بهشت است ز کوثر کم گوی",
+        "بنشین به بهشت با بهشتی رویی"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh169",
+      "multipleAttribution": true,
+      "textSha256": "8f172047267f64bcb93d16e7364e5000e9fca6cb384ac5d71cb1621248c11e96"
+    },
+    {
+      "id": 170,
+      "lines": [
+        "خوش باش که پخته‌اند سودای تو دی",
+        "فارغ شده‌اند از تمنای تو دی",
+        "قصه چه کنم که به تقاضای تو دی",
+        "دادند قرار کار فردای تو دی"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh170",
+      "multipleAttribution": false,
+      "textSha256": "d42edbd3e7d938a786313d34e3c4d7a928c107800b1f8a6c76bdbe97f8319a02"
+    },
+    {
+      "id": 171,
+      "lines": [
+        "در کارگه کوزه‌گری کردم رای",
+        "در پایهٔ چرخ، دیدم استاد به پای",
+        "می‌کرد دلیر کوزه را دسته و سر",
+        "از کلهٔ پادشاه و از دستِ گدای"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh171",
+      "multipleAttribution": false,
+      "textSha256": "258c1f331798785950d1c26d21cb199d2f615072f47931b9351a86c1a1f781d5"
+    },
+    {
+      "id": 172,
+      "lines": [
+        "در گوشِ دلم گفت فلک پنهانی",
+        "«حکمی که قضا بُود، ز من می‌دانی؟»",
+        "در گردش خویش اگر مرا دست بُدی",
+        "خود را برهاندمی ز سرگردانی"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh172",
+      "multipleAttribution": false,
+      "textSha256": "eaff47b9aee7e095af85c5873eb4191b73bf1d5f07ae9fa5c57a2881c9ca04d3"
+    },
+    {
+      "id": 173,
+      "lines": [
+        "زان کوزهٔ می که نیست در وی ضرری",
+        "پُر کن قدحی، بخور، به من ده دگری",
+        "زان پیش‌تر ای صنم که در رهگذری",
+        "خاک من و تو، کوزه‌ کند، کوزه‌گری"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh173",
+      "multipleAttribution": false,
+      "textSha256": "a47ce9c23f32643c4d8d1ea6ff4c9ebbd7e5e42fff13e86ea66d76b5829888e6"
+    },
+    {
+      "id": 174,
+      "lines": [
+        "گر آمدنم به خود بُدی، نآمدمی",
+        "ور نیز شدن به من بُدی، کی شدمی",
+        "بِه زان نَبُدی که اندر این دِیر خراب",
+        "نه آمدمی، نه شدمی، نه بُدَمی؟"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh174",
+      "multipleAttribution": true,
+      "textSha256": "a1b225f52b3e3d4dbff09243b92477b77a26ade3cba6586569310df9a763a6ca"
+    },
+    {
+      "id": 175,
+      "lines": [
+        "گر دست دهد ز مغز گندم، نانی",
+        "وز مِی دو منی ز گوسفندی، رانی",
+        "با لاله‌رخی و گوشهٔ بستانی",
+        "عیشی بود آن، نه حد هر سلطانی"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh175",
+      "multipleAttribution": false,
+      "textSha256": "1da6a32f2dbe636e4d365d06e1be6d6e4f2cf2962ee8b90f4814027a7006b6e6"
+    },
+    {
+      "id": 176,
+      "lines": [
+        "گر کار فلک به عدل سنجیده بُدی",
+        "احوال فلک جمله پسندیده بُدی",
+        "ور عدل بُدی به کارها در گردون",
+        "کی خاطر اهل فضل رنجیده بُدی!"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh176",
+      "multipleAttribution": false,
+      "textSha256": "77b049f408c9fcb78b0abe45afcc7c729d9142eefd1a1fc858a7e745cd7d37c4"
+    },
+    {
+      "id": 177,
+      "lines": [
+        "هان کوزه‌گرا بپای اگر هشیاری",
+        "تا چند کنی بر گِل مردم خواری؟",
+        "انگشت فریدون و کف کی‌خسرو",
+        "بر چرخ نهاده‌ای، چه می‌پنداری؟"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh177",
+      "multipleAttribution": false,
+      "textSha256": "77da8a4171fe24b3e3a91b198b161399fbb2a71b7d8a399e21c0870955209a5d"
+    },
+    {
+      "id": 178,
+      "lines": [
+        "هنگام صبوح ای صنمِ فرخ‌پی",
+        "برساز ترانه‌ای و پیش‌آور می",
+        "کافکند به خاک صدهزاران جم و کِی",
+        "این آمدن تیر مَه و رفتن دی"
+      ],
+      "source": "https://ganjoor.net/khayyam/robaee/sh178",
+      "multipleAttribution": true,
+      "textSha256": "b6f3b6cac055db5d91fa5641b96c2062904f4e003b6c020ce5706071b6823ec9"
+    }
+  ]
+}
